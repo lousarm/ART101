@@ -23,8 +23,8 @@ body {
     position: absolute;
     left: 70%;
     top: 20%;
-    width: clamp(300px, 24vw, 420px);
-    height: clamp(300px, 24vw, 420px);
+    width: clamp(315px, 24vw, 420px);
+    height: clamp(315px, 24vw, 420px);
     transform: translateX(-50%);
     z-index: 2;
 
@@ -54,7 +54,7 @@ body {
     transform: translate(-50%, -50%);
     display: grid;
     grid-template-columns: repeat(4, 120px);
-    gap: clamp(65px, 5vw, 100px);
+    column-gap: clamp(70px, 7vw, 150px);
     z-index: 4;
 }
 
