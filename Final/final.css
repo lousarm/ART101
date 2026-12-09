@@ -22,9 +22,9 @@ body {
 #customer-area {
     position: absolute;
     left: 70%;
-    top: 21%;
-    width: clamp(335px, 24vw, 420px);
-    height: clamp(335px, 24vw, 420px);
+    top: 18%;
+    width: clamp(325px, 24vw, 420px);
+    height: clamp(325px, 24vw, 420px);
     transform: translateX(-50%);
     z-index: 2;
 
