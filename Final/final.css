@@ -23,8 +23,8 @@ body {
     position: absolute;
     left: 70%;
     top: 18%;
-    width: clamp(325px, 24vw, 420px);
-    height: clamp(325px, 24vw, 420px);
+    width: clamp(325px, 24vw, 400px);
+    height: clamp(325px, 24vw, 400px);
     transform: translateX(-50%);
     z-index: 2;
 
